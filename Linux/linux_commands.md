@@ -33,7 +33,34 @@ Commands used to check system details:
 - cat file.txt
 - pwd
 
+## 4. Directory Management
+
+Commands used to manage directories:
+
+| Command | Purpose |
+|---|---|
+| mkdir folder | Creates a directory |
+| cd folder | Changes directory |
+| pwd | Shows current directory |
+| ls -l | Lists files in detail |
+| cd .. | Moves to parent directory |
+
+## 5. Linux Command Outputs
+
+The following commands were executed in the Linux terminal:
+
+| Command | Purpose |
+|---|---|
+| whoami | Displays current username |
+| pwd | Displays current location |
+| date | Displays current date and time |
+| uname -a | Displays system information |
+| ls | Lists files and folders |
+| df -h | Displays disk usage |
+| free -h | Displays memory usage |
+
 ## Conclusion
 
-Linux commands help users manage files,
-directories and system information.
+These Linux commands helped me understand
+system information, file management,
+directory management and basic terminal operations.
